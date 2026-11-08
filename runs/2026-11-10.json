@@ -1,0 +1,67 @@
+{
+  "status": "done",
+  "run_at": "2026-11-08T18:56:25+00:00",
+  "posts": [
+    {
+      "brand": "personal",
+      "publish_at": "2026-11-10T08:30:00+01:00",
+      "topic": "LLM-drafted vs doctor-written discharge summaries (npj Digital Medicine, Stony Brook)",
+      "sources": [
+        "https://doi.org/10.1038/s41746-026-03320-y",
+        "https://news.stonybrook.edu/newsroom/press-release/medical/study-shows-ai-may-improve-patient-discharge-summaries/"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-5306419737285146160",
+      "media_file": "2026-11-10-personal-ai-discharge-summaries.pdf"
+    },
+    {
+      "brand": "personal",
+      "publish_at": "2026-11-11T08:30:00+01:00",
+      "topic": "Chatbots citing for-profit clinics for stem cell questions (SFU, BMJ Connections Digital Health & AI)",
+      "sources": [
+        "https://connectionsdigitalhealth.bmj.com/content/1/1/e000040",
+        "https://www.miragenews.com/research-warns-of-ai-chatbot-risks-and-private-1772708/"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-7640175647433799580",
+      "media_file": "2026-11-11-personal-chatbots-for-profit-sources.pdf"
+    },
+    {
+      "brand": "sicknote",
+      "publish_at": "2026-11-10T09:00:00+00:00",
+      "topic": "UK flu above baseline; when to stay home; 7-day self-certification",
+      "sources": [
+        "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-5-november-2026-week-45",
+        "https://www.nhs.uk/conditions/flu/treatment/",
+        "https://www.gov.uk/taking-sick-leave"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-1698251517811405366",
+      "media_file": "2026-11-10-sicknote-uk-flu-stay-home.pdf"
+    },
+    {
+      "brand": "sicknote",
+      "publish_at": "2026-11-11T09:00:00+00:00",
+      "topic": "Ireland: statutory sick leave then Illness Benefit; Budget 2027 +€10",
+      "sources": [
+        "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/sick-leave-and-sick-pay/",
+        "https://www.citizensinformation.ie/en/social-welfare/disability-and-illness/illness-benefit/",
+        "https://www.citizensinformation.ie/en/money-and-tax/budgets/social-welfare-rates-announced-in-budget-2027/"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-7201842881796159329",
+      "media_file": "2026-11-11-sicknote-ireland-illness-benefit.pdf"
+    },
+    {
+      "brand": "sicknote",
+      "publish_at": "2026-11-12T09:00:00+00:00",
+      "topic": "Sick child: UK time off for dependants vs Ireland force majeure leave",
+      "sources": [
+        "https://www.gov.uk/time-off-for-dependants",
+        "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/types-of-leave-from-work/",
+        "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-5-november-2026-week-45"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-2954445449596417125",
+      "media_file": "2026-11-12-sicknote-sick-child-time-off.pdf",
+      "reshare": true
+    }
+  ],
+  "missing": [],
+  "notes": "No Sicknote Radar figure: the daily digest covers one day only. nature.com and bmj.com could not be fetched: p1 checked against the Stony Brook release and news-medical (DOI); p2 checked against Mirage News only, so 'unproven' and accuracy claims were removed. One review round; fixes applied (wrong weekday in s1 example, X-not-Y lines, sick cert wording, s3 summary paragraph). Scanner hits on s1/s2 slides are the renderer's ** accent markup. No sicknote.com link on s3: no matching page found."
+}
