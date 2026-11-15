@@ -1,0 +1,62 @@
+{
+  "status": "done",
+  "run_at": "2026-11-15T18:54:32+00:00",
+  "posts": [
+    {
+      "brand": "personal",
+      "publish_at": "2026-11-17T08:30:00+01:00",
+      "topic": "LLM overuse and false restraint on Choosing Wisely scenarios (Annals of Internal Medicine, BGU/Clalit)",
+      "sources": [
+        "https://doi.org/10.7326/ANNALS-26-01667",
+        "https://medicalxpress.com/news/2026-10-reveals-ai-chatbots-unnecessary-medical.html"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-295237862828652236",
+      "media_file": "2026-11-17-personal-ai-choosing-wisely.pdf"
+    },
+    {
+      "brand": "personal",
+      "publish_at": "2026-11-18T08:30:00+01:00",
+      "topic": "Video vs phone primary care telemedicine consults (BMC Primary Care, Porto/knok)",
+      "sources": [
+        "https://doi.org/10.1186/s12875-026-03454-8"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-9163042904197151950",
+      "media_file": "2026-11-18-personal-video-vs-phone-consults.pdf"
+    },
+    {
+      "brand": "sicknote",
+      "publish_at": "2026-11-17T09:00:00+00:00",
+      "topic": "UK sickness absence 2025 (ONS): minor illness vs long-term conditions",
+      "sources": [
+        "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/articles/sicknessabsenceinthelabourmarket/latest"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-5537960674237003231",
+      "media_file": "2026-11-17-sicknote-uk-sickness-absence-2025.pdf"
+    },
+    {
+      "brand": "sicknote",
+      "publish_at": "2026-11-18T09:00:00+00:00",
+      "topic": "Ireland: sick during annual leave, certified days restored; accrual and 15-month carry-over",
+      "sources": [
+        "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/annual-leave/"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-1555884896362544212",
+      "media_file": "2026-11-18-sicknote-ireland-sick-on-annual-leave.pdf"
+    },
+    {
+      "brand": "sicknote",
+      "publish_at": "2026-11-19T09:00:00+00:00",
+      "topic": "Norovirus 48-hour rule, UK and Ireland; England season-to-date above average",
+      "sources": [
+        "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season/national-norovirus-and-rotavirus-report-week-46-report-data-to-week-45-data-up-to-8-november-2026",
+        "https://gov.uk/government/publications/stop-norovirus-spreading-this-winter-leaflet/how-to-stop-norovirus-spreading",
+        "https://www.hpsc.ie/a-z/gastroenteric/norovirus/factsheets/informationforemployers/"
+      ],
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=5915892743545375352",
+      "media_file": "2026-11-19-sicknote-norovirus-48-hours.pdf",
+      "reshare": true
+    }
+  ],
+  "missing": [],
+  "notes": "No Sicknote Radar figure: the digest covers one day only. Annals full text and Medical Xpress could not be fetched; p1 numbers checked against the abstract via Consensus; the 'doctors hesitate' line is attributed to press coverage. Frontiers chatbot readability study (3 Nov) considered and dropped as too close to last week's chatbot-sources post. One review round; fixes applied (unsourced 'most remote care is phone' removed, s1 hook and 'four times' wording, 'chatbot' vs API models, negative parallelism, diarrhoea added to s3 example, Viktor-experience lines turned into stated views). ONS figures are from May 2026, not the last 14 days. Scanner hits on slides are ** accent markup and DOI hyphens. No sicknote.com link on s1/s3: no matching page found. Last week's five drafts (10–12 Nov) were still unscheduled drafts in Metricool at run time."
+}
