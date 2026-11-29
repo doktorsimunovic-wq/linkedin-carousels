@@ -59,8 +59,21 @@
    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=301389270970943587",
    "media_file": "2026-12-03-sicknote-england-fit-note-pilots.pdf",
    "reshare": true
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-04T08:30:00+01:00",
+   "topic": "Fit note reform pilots in England, GP and founder view; plain-text post",
+   "sources": [
+    "https://www.gov.uk/government/news/broken-fit-note-system-to-be-overhauled",
+    "https://hansard.parliament.uk/Commons/2026-05-21/debates/26052126000028/FitNoteReformPilotSchemes"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-5092009345350155603",
+   "media_file": null,
+   "format": "plain-text",
+   "on_demand": true
   }
  ],
  "missing": [],
- "notes": "Reach changes of 22 Nov applied: Wednesday personal post is plain text (171 words, no carousel, no hashtags); stake-first hooks on both personal posts. No first-person event from Viktor, so Wednesday is an opinion post. getScheduledPosts: no other personal post on 1 or 2 Dec (Viktor has personal posts set for 30 Nov and 3 Dec). Analytics 22 to 29 Nov: personal 4 posts (impressions 118, 97, 646, 81; comments 2, 1, 1, 1; the 646 was the plain-text post of 25 Nov); page 5 posts (impressions 55, 68, 24, 18, 12). 1 page draft expired unapproved in the last 14 days: 19 Nov. No Sicknote Radar figure: digest covers one day only. No sicknote.com link: site searches returned no sicknote.com pages. Topics not from the last 14 days except via coverage: NEJM AI study is from May 2025, covered again by Digital Trends on 25 Nov 2026 (Axios 23 Nov could not be fetched); Edinburgh review Sept 2026; fit note pilots May 2026. Dropped: Christmas party absence (no primary source), Ireland Sick Leave Act cert rules (Citizens Information and lawreform fetches blocked; also close to 11 Nov topic). OWTA read from irishstatutebook (version not stated on page); WRC page read via extracted summary. One review round; fixes applied (p1 'best defence' claim corrected, jury wording, slide negative parallelisms; p2 opener no longer implies Viktor uses a scribe; s1 'recommends' wording; s2 part-time 40-hour caveat added to hook; s3 hook overstated replacement, 'around 93%', area names; reshare 'formality' line). Scanner hits on slides are renderer ** accent markup only."
+ "notes": "Reach changes of 22 Nov applied: Wednesday personal post is plain text (171 words, no carousel, no hashtags); stake-first hooks on both personal posts. No first-person event from Viktor, so Wednesday is an opinion post. getScheduledPosts: no other personal post on 1 or 2 Dec (Viktor has personal posts set for 30 Nov and 3 Dec). Analytics 22 to 29 Nov: personal 4 posts (impressions 118, 97, 646, 81; comments 2, 1, 1, 1; the 646 was the plain-text post of 25 Nov); page 5 posts (impressions 55, 68, 24, 18, 12). 1 page draft expired unapproved in the last 14 days: 19 Nov. No Sicknote Radar figure: digest covers one day only. No sicknote.com link: site searches returned no sicknote.com pages. Topics not from the last 14 days except via coverage: NEJM AI study is from May 2025, covered again by Digital Trends on 25 Nov 2026 (Axios 23 Nov could not be fetched); Edinburgh review Sept 2026; fit note pilots May 2026. Dropped: Christmas party absence (no primary source), Ireland Sick Leave Act cert rules (Citizens Information and lawreform fetches blocked; also close to 11 Nov topic). OWTA read from irishstatutebook (version not stated on page); WRC page read via extracted summary. One review round; fixes applied (p1 'best defence' claim corrected, jury wording, slide negative parallelisms; p2 opener no longer implies Viktor uses a scribe; s1 'recommends' wording; s2 part-time 40-hour caveat added to hook; s3 hook overstated replacement, 'around 93%', area names; reshare 'formality' line). Scanner hits on slides are renderer ** accent markup only. On-demand addition (Viktor in chat, 29 Nov): personal plain-text post on the fit note pilots, Fri 4 Dec 08:30, because 3 Dec already has a scheduled personal post."
 }
