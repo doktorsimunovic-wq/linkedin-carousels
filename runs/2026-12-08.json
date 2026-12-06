@@ -1,0 +1,118 @@
+{
+ "status": "done",
+ "run_at": "2026-12-06T19:03:44+00:00",
+ "page_plain_text_days": [
+  "Tuesday",
+  "Thursday"
+ ],
+ "posts": [
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-07T08:30:00+01:00",
+   "topic": "Young adults using AI chatbots for mental health support (JAMA Network Open, Russell/Allem); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1001/jamanetworkopen.2026.47599",
+    "https://www.eurekalert.org/news-releases/1153254"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-6327729763280269804",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-08T08:30:00+01:00",
+   "topic": "LLMs screening urgent patient portal messages, cloud vs on-premise (npj Digital Medicine, Mass General Brigham)",
+   "sources": [
+    "https://doi.org/10.1038/s41746-026-03477-6",
+    "https://www.eurekalert.org/news-releases/1154289"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-2010900959630573253",
+   "media_file": "2026-12-08-personal-ai-urgent-portal-messages.pdf",
+   "format": "carousel"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-09T08:30:00+01:00",
+   "topic": "GP and patient agreement on remote consultation quality (Scand J Prim Health Care, Norway); plain-text founder post",
+   "sources": [
+    "https://doi.org/10.1080/02813432.2026.2761812"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-2188262263407423792",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-10T08:30:00+01:00",
+   "topic": "Perceived practice efficiency and physician burnout (Mayo Clinic Proceedings, Stanford); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1016/j.mayocp.2026.08.018",
+    "https://news.stanford.edu/stories/2026/11/doctor-burnout-practice-efficiency-research"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-6404953580935625412",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-11T08:30:00+01:00",
+   "topic": "UK government response to the National Commission on AI regulation in healthcare: public list of authorised AI devices; plain-text opinion post",
+   "sources": [
+    "https://www.gov.uk/government/publications/government-response-to-the-national-commissions-recommendations-on-the-regulation-of-ai-in-healthcare/government-response-to-the-national-commissions-recommendations-on-the-regulation-of-ai-in-healthcare"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=6909395651579036568",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-08T09:00:00+00:00",
+   "topic": "GB: health questions before a job offer (Equality Act 2010 s.60, Acas)",
+   "sources": [
+    "https://legislation.gov.uk/ukpga/2010/15/section/60",
+    "https://www.acas.org.uk/hiring-someone/follow-discrimination-law"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=2395352822336211587",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-09T09:00:00+00:00",
+   "topic": "GB: pay during a phased return; SSP only for full days not worked (Acas)",
+   "sources": [
+    "https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-7014954077349786982",
+   "media_file": "2026-12-09-sicknote-gb-phased-return-pay.pdf",
+   "format": "carousel"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-10T09:00:00+00:00",
+   "topic": "GB: Access to Work grant for employees with health conditions (GOV.UK)",
+   "sources": [
+    "https://www.gov.uk/access-to-work",
+    "https://www.gov.uk/access-to-work/eligibility"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-6259744728962545691",
+   "media_file": null,
+   "format": "plain-text",
+   "reshare": true
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-11T09:00:00+00:00",
+   "topic": "Ireland: Injury Benefit after a work accident; day 6 after SSP, 26 weeks, 6-week claim deadline",
+   "sources": [
+    "https://www.citizensinformation.ie/en/social-welfare/disability-and-illness/injury-benefit/",
+    "https://www.gov.ie/en/department-of-social-protection/services/injury-benefit/"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=3560435766069774540",
+   "media_file": "2026-12-11-sicknote-ireland-injury-benefit.pdf",
+   "format": "carousel"
+  }
+ ],
+ "missing": [],
+ "notes": "First week of DAILY PERSONAL POSTS (Mon to Fri, Tue carousel) and PAGE FORMAT TEST (Tue/Thu plain text, Wed/Fri carousel; no earlier run had page plain-text days, so Tue/Thu). No first-person event from Viktor, so personal plain-text days are opinion posts. getScheduledPosts: no other posts on 7 to 11 Dec for either brand. Analytics 29 Nov to 6 Dec: personal 5 posts (impressions 100, 117, 269, 40, 110; comments 1, 1, 3, 1, 1; the 269 was the plain-text post of 2 Dec), page 4 posts (impressions 19, 28, 66, 58). Expired drafts in last 14 days: 1 page draft dated 30 Nov (the 'TEST DRAFT, do not publish' created 29 Oct). Page test comparison line left out: no test post published yet. Sicknote Radar digest not used (previous runs found it covers one day only). No sicknote.com link: site searches returned no sicknote.com pages. p2: nature.com not fetchable; figures from the Mass General Brigham release (EurekAlert); the Research Square preprint covers only the epilepsy cohort, so primary care figures rest on the release. p3, p4 and p1 checked against PubMed abstracts. p5 source is from 6 Oct 2026, outside 14 days. s4 avoids weekly rates: Citizens Information page shows 2024 rates and gov.ie shows different ones. Christmas Bonus 2026 topic dropped: no 2026 primary source found. One review round; fixes applied (p1 hook made conditional, p2 'pre-AI' to 'before large language models' and close slide, p3 positioning line and estimate strength, p4 academic health systems and causal hook, p5 'consider' wording and superlative, s1 candidate pool, s2 different work, s4 SSP entitlement and direct journey/prescribed disease). Scanner hits on slides are renderer ** markup and a DOI hyphen only."
+}
