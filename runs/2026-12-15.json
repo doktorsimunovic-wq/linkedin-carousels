@@ -1,0 +1,116 @@
+{
+ "status": "done",
+ "run_at": "2026-12-13T19:52:00+00:00",
+ "page_plain_text_days": [
+  "Wednesday",
+  "Friday"
+ ],
+ "posts": [
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-14T08:30:00+01:00",
+   "topic": "Chatbots drop safety-netting over a multi-turn conversation (Clin Cosmet Investig Dermatol, Chengdu, simulated eczema cases); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.2147/CCID.S666259"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-2789768355368450464",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-15T08:30:00+01:00",
+   "topic": "ChatGPT vs physicians on real bedside questions; graders identified ChatGPT 99.3% of the time (BMC Med Inform Decis Mak, Loma Linda)",
+   "sources": [
+    "https://doi.org/10.1186/s12911-026-03817-2"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=1063882298294748800",
+   "media_file": "2026-12-15-personal-chatgpt-vs-doctors-grading.pdf",
+   "format": "carousel"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-16T08:30:00+01:00",
+   "topic": "Psychotherapy at work did not reduce sick days for employees with common mental disorders (German RCT, Psychother Psychosom); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1159/000549531"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-1461014505475193555",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-17T08:30:00+01:00",
+   "topic": "13 years of appointments in one English GP practice: admin and communication share of coded work doubled, phone volume 2.5x 2019 (Int J Med Inform, Derby); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1016/j.ijmedinf.2026.106837"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-6960519847330429871",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-18T08:30:00+01:00",
+   "topic": "Clinic-built LLM decision support in primary care: failure modes, acceptance and monthly cost (Singapore Med J, Kuala Lumpur); plain-text founder post",
+   "sources": [
+    "https://doi.org/10.4103/singaporemedj.SMJ-2026-250"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=5745328721008086685",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-15T09:00:00+00:00",
+   "topic": "GB: getting a medical report from an employee's GP (Access to Medical Reports Act 1988, Acas)",
+   "sources": [
+    "https://www.legislation.gov.uk/ukpga/1988/28",
+    "https://www.acas.org.uk/getting-a-doctors-report-about-an-employees-health"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-1029291239524644715",
+   "media_file": "2026-12-15-sicknote-gb-medical-reports-consent.pdf",
+   "format": "carousel"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-16T09:00:00+00:00",
+   "topic": "Ireland: statutory sick leave records, what to record and keep for 4 years (Sick Leave Act 2022 s.13, WRC)",
+   "sources": [
+    "https://www.irishstatutebook.ie/2022/en/act/pub/0024/sec0013.html",
+    "https://workplacerelations.ie/en/what_you_should_know/leave/sick-leave/"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=372201287456541605",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-17T09:00:00+00:00",
+   "topic": "Ireland: what HR needs from a sick employee's doctor; sick cert states unable to work (Sick Leave Act 2022 s.5(9)); DPC occupational health data case",
+   "sources": [
+    "https://www.irishstatutebook.ie/2022/en/act/pub/0024/print.html",
+    "https://dataprotection.ie/en/dpc-guidance/case-studies/disclosure-unauthorised-disclosure/processing-occupational-health-data"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-1134005148655989956",
+   "media_file": "2026-12-17-sicknote-ireland-what-hr-needs.pdf",
+   "format": "carousel",
+   "reshare": true
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-18T09:00:00+00:00",
+   "topic": "GB: linked periods of sickness for SSP, 8-week rule, rate fixed across linked periods (GOV.UK)",
+   "sources": [
+    "https://www.gov.uk/statutory-sick-pay-manually-calculate-your-employees-payments",
+    "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=3293314233066538134",
+   "media_file": null,
+   "format": "plain-text"
+  }
+ ],
+ "missing": [],
+ "notes": "Second week of DAILY PERSONAL POSTS and PAGE FORMAT TEST. Page plain-text days Wednesday and Friday (last run used Tuesday and Thursday); carousels Tuesday and Thursday. No first-person event from Viktor, so personal plain-text days are opinion posts. getScheduledPosts: no other posts on 14 to 18 Dec for either brand. Analytics 6 to 13 Dec: personal 5 posts (impressions 183, 125, 492, 256, 117; comments 1, 4, 2, 2, 1; carousel was the 125), page 4 posts (impressions 124, 38, 112, 21). Page test 8 Dec to now: plain text 2 posts avg 118; carousels 2 posts avg 30 (29.5, rounded with Python round). Expired drafts in last 14 days: 1 page draft dated 30 Nov (the 'TEST DRAFT, do not publish' created 29 Oct). Sicknote Radar digest not used (previous runs found it covers one day only). No sicknote.com link: site searches returned no sicknote.com pages. Sources: p1, p3, p4, p5 checked against PubMed abstracts (p1 also reviewer full text); p2 against PMC full text. p3 PubMed lists vol 95 issue 6, 30 Nov 2026; reviewer saw an online-first date of Dec 2025, so the post cites 2026 only. s3 DPC case study is from 2024. One review round; fixes applied (p1 hook 'vaguer' not 'drop', denominator for 17 of 19, overall-score wording, opener no longer states a personal habit; p2 three graders per answer from a panel of nine, harm/bias wording, dropped 'new', opener no longer states a personal habit, slide CTA 'I read every reply' removed; p3 date, 'small but significant', 'work-focused', 'back' not 'offer'; p4 telephone share, codes for adults, opener as a view; p5 acceptance phases, view wording; s1 written notice as legal duty, 21-day slide label; s3 reshare includes OH fit/unfit answer; s4 28-week sentence not tied to linking, 'Our advice' line for we voice). Scanner hits on slides are renderer ** markup and a DOI hyphen only."
+}
