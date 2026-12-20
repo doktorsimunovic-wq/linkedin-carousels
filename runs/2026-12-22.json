@@ -1,0 +1,120 @@
+{
+ "status": "done",
+ "run_at": "2026-12-20T18:56:02+00:00",
+ "page_plain_text_days": [
+  "Tuesday",
+  "Thursday"
+ ],
+ "posts": [
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-21T08:30:00+01:00",
+   "topic": "Local LLM drafting physician letters with rule-based pseudonymisation, 26.5% time saving (Die Ophthalmologie, Bonn); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1007/s00347-026-02585-8"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=8762738364439283659",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-22T08:30:00+01:00",
+   "topic": "Withdrawal of QOF pay for performance in England, recorded achievement fell 24.2 points (Social Science & Medicine, MMU)",
+   "sources": [
+    "https://doi.org/10.1016/j.socscimed.2026.120137"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-4958595020562284471",
+   "media_file": "2026-12-22-personal-qof-payment-withdrawal.pdf",
+   "format": "carousel"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-23T08:30:00+01:00",
+   "topic": "BMJ Christmas feature: chance four parents in their 70s are all at next Christmas, ONS life tables (Doré); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1136/bmj-2026-101486",
+    "https://bmjgroup.com/is-this-the-last-christmas-together/"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-6339778649778142016",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-24T08:30:00+01:00",
+   "topic": "LLM-based AI care service for older adults living alone, 10-month Korean national pilot (Ann Geriatr Med Res); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.4235/agmr.26.0077"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-6320418890304961828",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "personal",
+   "publish_at": "2026-12-25T08:30:00+01:00",
+   "topic": "Emergency department attendances in England 25.1% lower on Christmas Day (Emerg Med J, Oxford); plain-text opinion post",
+   "sources": [
+    "https://doi.org/10.1136/emermed-2026-216728",
+    "https://bmjgroup.com/emergency-department-attendances-in-england-plunge-by-25-on-christmas-day/"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7721132&openWithPostUuid=-6016300323713364301",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-22T09:00:00+00:00",
+   "topic": "GB: return-to-work meetings, not a legal requirement, what to cover (Acas)",
+   "sources": [
+    "https://www.acas.org.uk/absence-from-work/returning-to-work-after-absence"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-7624680568080872530",
+   "media_file": null,
+   "format": "plain-text"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-23T09:00:00+00:00",
+   "topic": "GB: holiday while off sick; accrual, sick on holiday, 4 weeks carry-over within 18 months (Acas)",
+   "sources": [
+    "https://www.acas.org.uk/checking-sick-pay/sick-pay-and-holiday-pay"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=-1023565014531813438",
+   "media_file": "2026-12-23-sicknote-gb-holiday-while-off-sick.pdf",
+   "format": "carousel"
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-24T09:00:00+00:00",
+   "topic": "Ireland: statutory sick leave resets each calendar year, unused days lapse (Sick Leave Act 2022 s.5, S.I. 10/2024, WRC)",
+   "sources": [
+    "https://www.irishstatutebook.ie/2022/en/act/pub/0024/sec0005.html",
+    "https://www.irishstatutebook.ie/2024/en/si/0010.html",
+    "https://www.gov.ie/ga/an-roinn-fiontar-turas%C3%B3ireachta-agus-fosta%C3%ADochta/preaseisiuinti/entitlement-to-statutory-sick-leave-to-remain-unchanged-at-5-days",
+    "https://workplacerelations.ie/en/what_you_should_know/leave/sick-leave/"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=2443304795923040484",
+   "media_file": null,
+   "format": "plain-text",
+   "reshare": true,
+   "reshare_text": "I founded Sicknote. In Ireland, statutory sick days reset on 1 January, and unused days don't carry over.\n\nAs a GP, I'd add one thing: every one of those days needs a sick cert from a doctor. For a one-day illness, that means a GP appointment for a day off.\n\nGPs: should a one-day absence need a sick cert? Yes or no."
+  },
+  {
+   "brand": "sicknote",
+   "publish_at": "2026-12-25T09:00:00+00:00",
+   "topic": "Ireland: carer's leave, up to 104 weeks unpaid, 12 months service, 13-week refusal rule (Carer's Leave Act 2001 ss.6, 8; WRC)",
+   "sources": [
+    "https://revisedacts.lawreform.ie/eli/2001/act/19/section/6/revised/en/html",
+    "https://revisedacts.lawreform.ie/eli/2001/act/19/section/8/revised/en/html",
+    "https://workplacerelations.ie/en/what_you_should_know/leave/carer's%20leave/"
+   ],
+   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7622007&openWithPostUuid=7789985410115126270",
+   "media_file": "2026-12-25-sicknote-ireland-carers-leave.pdf",
+   "format": "carousel"
+  }
+ ],
+ "missing": [],
+ "notes": "Third week of DAILY PERSONAL POSTS and PAGE FORMAT TEST. Page plain-text days Tuesday and Thursday (last run used Wednesday and Friday); carousels Wednesday and Friday. No first-person event from Viktor, so personal plain-text days are opinion posts. getScheduledPosts: no other posts on 21 to 25 Dec for either brand; no expired drafts 6 to 20 Dec. Analytics 13 to 20 Dec: personal 5 posts (impressions 646, 102, 2828, 164, 90; comments 1, 2, 2, 1, 1; carousel was the 102), page 4 posts (impressions 46, 173, 19, 30). Page test 8 Dec to now: plain text 4 posts avg 118 (117.75); carousels 4 posts avg 37. Sicknote Radar digest not used (previous runs found it covers one day only). No sicknote.com link: site search returned no sicknote.com pages. Week falls on Christmas; Thu and Fri drafts are 24 and 25 Dec. Sources: journal papers checked against PubMed abstracts (p3 BMJ feature has no abstract, checked against BMJ Group release); s3 2027 entitlement not stated as a number since no source confirms it beyond the undated 2025 Department release; Partial Capacity Benefit topic dropped during research (eligibility list missing from gov.ie page). One review round; fixes applied (p1 opener without Sicknote, 'tested'; p2 eligible-count wording, percentage points on slide, limit slide, 'new study', recorded-care conclusion; p3 ONS named, feature-not-study limit, forced three removed; p4 both authors Marknova, exploratory domains; p5 stake-first opener, mortality caveat; s1 stake-first opener; s2 'Christmas', we voice; s3 stake-first opener, 2027 number removed, reshare habit removed and question added; s4 'family member' opener, confirmation document, we voice). Scanner hits left: renderer ** markup on p2 slide and 'offers' in a BMJ press release title."
+}
